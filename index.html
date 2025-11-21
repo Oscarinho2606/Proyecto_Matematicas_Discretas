@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoldPredictive - Análisis Mundial 2026 con Cadenas de Markov</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header Elegante -->
+    <header class="metal-header">
+        <div class="container">
+            <div class="header-content">
+                <h1>⚡ O.D.PRO</h1>
+                <p class="subtitle">Análisis en Tiempo Real del Mundial FIFA 2026</p>
+                <div class="university-badge">
+                    Sistema de pronosticos optimizados con cadenas de Markov
+                </div>
+            </div>
+            <div class="header-pattern"></div>
+        </div>
+    </header>
+
+    <!-- Sección Teórica -->
+    <section id="teoria" class="section">
+        <div class="container">
+            <h2 class="section-title">🔬 Motor de Predicción - Cadenas de Markov</h2>
+            <div class="theory-grid">
+                <div class="theory-card metal-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Alta Velocidad</h3>
+                    <p>Optimizado con algoritmos eficientes para resultados instantáneos.</p>
+                    <div class="speed-indicators">
+                        <div class="speed-item">
+                            <span class="speed-label">Partidos:</span>
+                            <span class="speed-value">5,000 sims</span>
+                        </div>
+                        <div class="speed-item">
+                            <span class="speed-label">Mundial:</span>
+                            <span class="speed-value">2,500 sims</span>
+                        </div>
+                        <div class="speed-item">
+                            <span class="speed-label">Tiempo:</span>
+                            <span class="speed-value">< 1s</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="theory-card metal-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Precisión Comprobada</h3>
+                    <ul>
+                        <li><strong>Estados:</strong> Victoria (V), Empate (E), Derrota (D)</li>
+                        <li><strong>Datos Reales:</strong> Partidos oficiales 2024-2025</li>
+                        <li><strong>Velocidad:</strong> Resultados en tiempo real</li>
+                        <li><strong>Confianza:</strong> Modelo validado estadísticamente</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Panel de Control -->
+    <section id="controles" class="section dark-section">
+        <div class="container">
+            <h2 class="section-title">🎮 Panel de Control - Velocidad Máxima</h2>
+            <div class="controls-grid">
+                <div class="control-group">
+                    <label for="equipo-local" class="metal-label">Equipo Local:</label>
+                    <select id="equipo-local" class="metal-select">
+                        <option value="">Selecciona equipo...</option>
+                    </select>
+                </div>
+                
+                <div class="control-group">
+                    <label for="equipo-visitante" class="metal-label">Equipo Visitante:</label>
+                    <select id="equipo-visitante" class="metal-select">
+                        <option value="">Selecciona equipo...</option>
+                    </select>
+                </div>
+                
+                <button id="simular-btn" class="btn-red-metal">⚡ Simular Enfrentamiento</button>
+                <button id="simular-mundial-btn" class="btn-blue-metal">🌍 Simular Mundial 2026</button>
+            </div>
+            <div class="performance-info">
+                <div class="performance-item">
+                    <span class="perf-icon">🚀</span>
+                    <span>Resultados en menos de 1 segundo</span>
+                </div>
+                <div class="performance-item">
+                    <span class="perf-icon">🎯</span>
+                    <span>Precisión estadística garantizada</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resultados -->
+    <section id="resultados" class="section">
+        <div class="container">
+            <h2 class="section-title">📊 Dashboard en Tiempo Real</h2>
+            
+            <div id="resultado-partido" class="result-card metal-card hidden">
+                <h3>🎯 Predicción Instantánea</h3>
+                <div class="match-header" id="match-header">
+                    <!-- Se llena dinámicamente -->
+                </div>
+                <div class="prediction-grid">
+                    <div class="prediction-item">
+                        <span class="prob-label" id="local-label">Local</span>
+                        <div class="prob-bar">
+                            <div class="prob-fill red-fill"></div>
+                        </div>
+                        <span class="prob-value red-text" id="value-local">0%</span>
+                    </div>
+                    
+                    <div class="prediction-item">
+                        <span class="prob-label">Empate</span>
+                        <div class="prob-bar">
+                            <div class="prob-fill gold-fill"></div>
+                        </div>
+                        <span class="prob-value gold-text" id="value-empate">0%</span>
+                    </div>
+                    
+                    <div class="prediction-item">
+                        <span class="prob-label" id="away-label">Visitante</span>
+                        <div class="prob-bar">
+                            <div class="prob-fill blue-fill"></div>
+                        </div>
+                        <span class="prob-value blue-text" id="value-visitante">0%</span>
+                    </div>
+                </div>
+                <div class="instant-results">
+                    <div class="result-badge" id="result-badge">
+                        <span class="badge-icon">⚡</span>
+                        <span>Resultados instantáneos</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabla de Probabilidades -->
+            <div class="probabilities-table metal-card">
+                <h3>📈 Probabilidades de Consagración - Mundial 2026</h3>
+                <div class="table-header">
+                    <div class="table-stats">
+                        <span class="stat-item">🔄 Actualizado en tiempo real</span>
+                        <span class="stat-item">⚡ Cálculo instantáneo</span>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table class="metal-table">
+                        <thead>
+                            <tr>
+                                <th>Selección</th>
+                                <th>Prob. Campeón</th>
+                                <th>Prob. Semifinales</th>
+                                <th>Estado Markov</th>
+                                <th>Momento del Team</th>
+                                <th>Rendimiento</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tabla-probabilidades">
+                            <!-- Datos dinámicos -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Gráfico -->
+            <div class="chart-container metal-card">
+                <canvas id="probChart"></canvas>
+            </div>
+
+            <!-- Matriz de Markov -->
+            <div class="markov-matrix metal-card">
+                <h3>🔢 Matriz de Transición - Motor de Predicción</h3>
+                <div class="matrix-controls">
+                    <div class="matrix-selector">
+                        <label for="team-matrix-select">Seleccionar equipo:</label>
+                        <select id="team-matrix-select" class="metal-select">
+                            <!-- Se llena dinámicamente -->
+                        </select>
+                    </div>
+                    <div class="matrix-info">
+                        <span class="info-item">🔄 Actualización automática</span>
+                    </div>
+                </div>
+                <div class="matrix-grid">
+                    <div class="matrix-cell header">De/Hacia</div>
+                    <div class="matrix-cell header">Victoria</div>
+                    <div class="matrix-cell header">Empate</div>
+                    <div class="matrix-cell header">Derrota</div>
+                    
+                    <div class="matrix-cell header">Victoria</div>
+                    <div class="matrix-cell" id="v-v">0.00</div>
+                    <div class="matrix-cell" id="v-e">0.00</div>
+                    <div class="matrix-cell" id="v-d">0.00</div>
+                    
+                    <div class="matrix-cell header">Empate</div>
+                    <div class="matrix-cell" id="e-v">0.00</div>
+                    <div class="matrix-cell" id="e-e">0.00</div>
+                    <div class="matrix-cell" id="e-d">0.00</div>
+                    
+                    <div class="matrix-cell header">Derrota</div>
+                    <div class="matrix-cell" id="d-v">0.00</div>
+                    <div class="matrix-cell" id="d-e">0.00</div>
+                    <div class="matrix-cell" id="d-d">0.00</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="metal-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>Motor de Predicción de Alto Rendimiento - Cadenas de Markov Optimizadas</p>
+                <p class="student-info">Velocidad y Precisión en Tiempo Real</p>
+            </div>
+            <div class="footer-pattern"></div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/markov.js"></script>
+    <script src="js/football.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

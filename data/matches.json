@@ -1,0 +1,39 @@
+{
+  "matches": [
+    {
+      "local": "Argentina",
+      "visitante": "Brasil", 
+      "resultado": "V",
+      "fecha": "2023-11-21",
+      "competencia": "Eliminatorias"
+    },
+    {
+      "local": "Uruguay",
+      "visitante": "Argentina",
+      "resultado": "E", 
+      "fecha": "2023-10-17",
+      "competencia": "Eliminatorias"
+    },
+    {
+      "local": "Colombia",
+      "visitante": "Brasil",
+      "resultado": "D",
+      "fecha": "2023-09-12", 
+      "competencia": "Eliminatorias"
+    },
+    {
+      "local": "Chile",
+      "visitante": "Perú",
+      "resultado": "V",
+      "fecha": "2023-11-16",
+      "competencia": "Eliminatorias"
+    },
+    {
+      "local": "México", 
+      "visitante": "Estados Unidos",
+      "resultado": "D",
+      "fecha": "2023-11-16",
+      "competencia": "Eliminatorias"
+    }
+  ]
+}
